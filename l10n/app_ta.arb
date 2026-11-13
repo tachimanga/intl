@@ -1779,5 +1779,27 @@
     "premium_b_page_curl_title": "யதார்த்தமான பக்கச் சுருள்",
     "premium_b_page_curl_description": "கிடைமட்ட ஒற்றைப் பக்க மற்றும் இரட்டைப் பக்க வாசிப்பு முறைகளில் இயல்பான பக்கச் சுருள் அனிமேஷன்களை அனுபவிக்கவும்.",
     "backup_invalid_format_title": "தவறான காப்புநகல் வடிவம்",
-    "backup_invalid_format_message": "இந்த காப்புநகலில் வடிவமைப்புச் சிக்கல் உள்ளது; அதை மீட்டமைக்க முடியாது.\n\nஇது மூன்றாம் தரப்பு மாற்றியால் உருவாக்கப்பட்டிருந்தால், அசல் காப்புநகலைப் பயன்படுத்தி Tachiyomi/Mihon காப்புநகலை உருவாக்கவும். பின்னர் சிறந்த இணக்கத்திற்காக அதை இறக்குமதி செய்ய காப்புநகல் → Mihon காப்புநகலை இறக்குமதி செய் என்பதற்குச் செல்லவும்.\n\nஇந்தக் காப்புநகல் மாற்றியால் உருவாக்கப்படவில்லை என்றால், உதவிக்கு எங்களைத் தொடர்புகொள்ளவும்."
+    "backup_invalid_format_message": "இந்த காப்புநகலில் வடிவமைப்புச் சிக்கல் உள்ளது; அதை மீட்டமைக்க முடியாது.\n\nஇது மூன்றாம் தரப்பு மாற்றியால் உருவாக்கப்பட்டிருந்தால், அசல் காப்புநகலைப் பயன்படுத்தி Tachiyomi/Mihon காப்புநகலை உருவாக்கவும். பின்னர் சிறந்த இணக்கத்திற்காக அதை இறக்குமதி செய்ய காப்புநகல் → Mihon காப்புநகலை இறக்குமதி செய் என்பதற்குச் செல்லவும்.\n\nஇந்தக் காப்புநகல் மாற்றியால் உருவாக்கப்படவில்லை என்றால், உதவிக்கு எங்களைத் தொடர்புகொள்ளவும்.",
+    "cropBorder": "ஓரங்களை வெட்டு",
+    "chapter_list_refreshing": "மீண்டும் ஏற்றப்படுகிறது",
+    "@chapter_list_refreshing": {
+        "description": "Chapter list refresh in progress"
+    },
+    "chapter_list_may_outdated": "கதைப்பகுதிகளின் வரிசை பழையதாக இருக்கலாம்",
+    "@chapter_list_may_outdated": {
+        "description": "Chapter list may be outdated warning"
+    },
+    "n_new_chapters": "{count, plural, one{1 புதிய அத்தியாயம்} other{{count} புதிய அத்தியாயங்கள்}}",
+    "@n_new_chapters": {
+        "description": "Number of new chapters found after refresh",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "no_new_chapters_found": "புதிய பகுதிகள் எதுவும் இல்லை",
+    "@no_new_chapters_found": {
+        "description": "Shown after refresh when no new chapters were detected"
+    }
 }
