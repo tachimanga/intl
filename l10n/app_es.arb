@@ -459,11 +459,11 @@
     "synced_at_time": "Sincronizado a las {time}",
     "enable_sync_tip": "Activar la sincronización por primera vez requiere cargar toda tu biblioteca al servidor de sincronización. Puede tardar varios minutos dependiendo del número de títulos y tu ancho de banda. También podría causar un retraso temporal en tu dispositivo y consumir ciertos datos.",
     "sync_time_tip": "El proceso de sincronización depende de la hora exacta del dispositivo para manejar conflictos de datos, pero hay una diferencia significativa entre la hora actual del dispositivo y la hora del servidor. Por favor, corrija la hora del dispositivo. \nHora actual del dispositivo: {deviceTime}.\nHora del servidor de sincronización: {serverTime}.",
-    "sync_faq_q1": "¿Qué es la sincronización?",
+    "sync_faq_q1": "¿Qué es Sincronizar?",
     "sync_faq_a1": "La sincronización mantiene automáticamente actualizados, casi en tiempo real, tu biblioteca y datos de lectura de Tachimanga en todos tus dispositivos. Inicia sesión en la misma cuenta y habilita la sincronización en cada dispositivo.",
     "sync_faq_q2": "¿Qué datos se sincronizan?",
     "sync_faq_a2": "La sincronización incluye tu biblioteca y categorías, historial de lectura, progreso y marcadores de capítulos, registros de seguimiento y extensiones.",
-    "sync_faq_q3": "¿Qué datos no se sincronizan?",
+    "sync_faq_q3": "¿Qué datos no están sincronizados?",
     "sync_faq_a3": "Las descargas, los archivos de fuentes locales, los ajustes de la aplicación, los ajustes de las extensiones y las credenciales de inicio de sesión de seguimiento no se sincronizan.",
     "sync_faq_q4": "¿Cuándo se realiza la sincronización?",
     "sync_faq_a4": "Tras habilitar la sincronización, los cambios se sincronizan automáticamente casi en tiempo real. La sincronización también busca cambios al iniciar la aplicación o volver al primer plano. Puedes usar Sincronizar ahora en cualquier momento.",
@@ -1123,7 +1123,7 @@
     "whats_new_message_2": "Mejor compatibilidad con desafíos de verificación, cuadros de diálogo de entrada y páginas de texto.",
     "whats_new_title_3": "Correcciones y mejoras",
     "whats_new_message_3": "Correcciones de errores en los controles de Liquid Glass, los diseños de iPhone Duo y más.",
-    "whats_new_title_4": "",
+    "whats_new_title_4": "La versión reutilizable resalta 4 títulos. Actualizar con cada versión; deje el título y el mensaje en blanco para ocultar esta ranura.",
     "whats_new_message_4": "",
     "whats_new_title_5": "",
     "whats_new_message_5": "",
@@ -1236,5 +1236,6 @@
     "premium_b_page_curl_title": "Giro de página realista",
     "premium_b_page_curl_description": "Disfruta de animaciones naturales de giro de página en los modos de lectura horizontal de página única y doble página.",
     "backup_invalid_format_title": "Formato de copia de seguridad no válido",
-    "backup_invalid_format_message": "Esta copia de seguridad tiene un problema de formato y no se puede restaurar.\n\nSi fue generada por un conversor de terceros, usa la copia de seguridad original para generar una copia de seguridad de Tachiyomi/Mihon; después, ve a Copia de seguridad y restauracion → Importar copia de seguridad de Mihon para importarla con mayor compatibilidad.\n\nSi esta copia de seguridad no fue generada por un conversor, contáctanos para obtener ayuda."
+    "backup_invalid_format_message": "Esta copia de seguridad tiene un problema de formato y no se puede restaurar.\n\nSi fue generada por un conversor de terceros, usa la copia de seguridad original para generar una copia de seguridad de Tachiyomi/Mihon; después, ve a Copia de seguridad y restauracion → Importar copia de seguridad de Mihon para importarla con mayor compatibilidad.\n\nSi esta copia de seguridad no fue generada por un conversor, contáctanos para obtener ayuda.",
+    "cropBorder": "Bordes de cultivo"
 }
