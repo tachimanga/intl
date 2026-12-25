@@ -1237,5 +1237,5 @@
     "premium_b_page_curl_description": "Disfruta de animaciones naturales de giro de página en los modos de lectura horizontal de página única y doble página.",
     "backup_invalid_format_title": "Formato de copia de seguridad no válido",
     "backup_invalid_format_message": "Esta copia de seguridad tiene un problema de formato y no se puede restaurar.\n\nSi fue generada por un conversor de terceros, usa la copia de seguridad original para generar una copia de seguridad de Tachiyomi/Mihon; después, ve a Copia de seguridad y restauracion → Importar copia de seguridad de Mihon para importarla con mayor compatibilidad.\n\nSi esta copia de seguridad no fue generada por un conversor, contáctanos para obtener ayuda.",
-    "cropBorder": "Bordes de cultivo"
+    "cropBorder": "Recortar bordes"
 }
